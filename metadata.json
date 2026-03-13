@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 创意设计师 0313",
+  "description": "A top-tier AI design assistant that learns from the web and reference images to create stunning, brand-level graphic and 3D designs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
